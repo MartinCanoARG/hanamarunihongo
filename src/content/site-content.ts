@@ -20,11 +20,13 @@ export type FaqItem = {
 
 export const siteContent = {
   academyName: "Hanamaru Nihongo",
+  academyNameJa: "花丸日本語",
   tagline: "Academia de idioma y cultura japonesa",
   description:
     "Landing institucional para una academia de japonés con una presencia visual serena, moderna y fácil de mantener.",
   backgroundImage: "/hero-bg.jpg",
   hero: {
+    accentJa: "\u3088\u3046\u3053\u305d",
     eyebrow: "Idioma, cultura y acompañamiento cercano",
     title: "Hanamaru Nihongo",
     subtitle: "Academia de idioma y cultura japonesa",
@@ -53,7 +55,7 @@ export const siteContent = {
     highlights: [
       "Clases para adolescentes y adultos",
       "Seguimiento cercano y materiales curados",
-      "Propuesta simple de sostener y actualizar",
+      "Aprendizaje claro y sostenible",
     ],
   },
   teacher: {
@@ -69,11 +71,11 @@ export const siteContent = {
       "Planificación por nivel",
       "Acompañamiento constante",
     ],
-    photoAlt: "Espacio para la foto de la profesora",
+    photoAlt: "Presentacion de la profesora",
   },
   courses: {
     title: "Cursos y niveles",
-    description: "Los niveles están centralizados en un único archivo para que editar la oferta sea rápido y simple.",
+    description: "Niveles y formatos pensados para acompanar distintas etapas del aprendizaje.",
     items: [
       {
         title: "Inicial",

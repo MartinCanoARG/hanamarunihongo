@@ -14,7 +14,7 @@ export function PetalsLayer() {
       {petals.map((petal, index) => (
         <span
           key={index}
-          className="floating-petal absolute top-[-10%] h-3.5 w-3.5 rounded-[100%_0_100%_100%] bg-[linear-gradient(180deg,rgba(244,198,205,0.9),rgba(232,171,183,0.85))]"
+          className={`floating-petal absolute top-[-10%] h-3 w-3 rounded-[100%_0_100%_100%] bg-[linear-gradient(180deg,rgba(244,198,205,0.82),rgba(232,171,183,0.78))] sm:h-3.5 sm:w-3.5 ${index > 3 ? "hidden sm:block" : ""}`}
           style={{
             left: petal.left,
             animationDelay: petal.delay,

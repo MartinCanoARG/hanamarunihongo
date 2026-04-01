@@ -21,15 +21,15 @@ export function SectionHeading({
   return (
     <div className={`max-w-2xl ${alignment}`}>
       {eyebrow ? (
-        <p className={`mb-3 text-xs font-semibold uppercase tracking-[0.32em] ${eyebrowColor}`}>
+        <p className={`mb-3 text-[11px] font-semibold uppercase tracking-[0.28em] sm:text-xs sm:tracking-[0.32em] ${eyebrowColor}`}>
           {eyebrow}
         </p>
       ) : null}
-      <h2 className={`font-display text-3xl leading-tight sm:text-4xl ${titleColor}`}>
+      <h2 className={`font-display text-2xl leading-tight sm:text-3xl lg:text-4xl ${titleColor}`}>
         {title}
       </h2>
       {description ? (
-        <p className={`mt-4 text-base leading-7 sm:text-lg ${descriptionColor}`}>{description}</p>
+        <p className={`mt-3 text-[15px] leading-7 sm:mt-4 sm:text-base sm:leading-8 lg:text-lg ${descriptionColor}`}>{description}</p>
       ) : null}
     </div>
   );

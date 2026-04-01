@@ -9,7 +9,7 @@ export function SurfacePanel({ className, children }: SurfacePanelProps) {
   return (
     <div
       className={cn(
-        "glass-panel rounded-[2rem]",
+        "glass-panel rounded-[1.6rem] sm:rounded-[2rem]",
         className,
       )}
     >
